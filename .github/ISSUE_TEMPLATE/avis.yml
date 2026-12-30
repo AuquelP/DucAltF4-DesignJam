@@ -1,0 +1,26 @@
+name: Donner mon avis
+description: Expliquer un détail qui gêne ou une idée qui faciliterait la visite.
+title: "[Avis] "
+body:
+  - type: markdown
+    attributes:
+      value: "Ce message sera public. Masque les informations personnelles sur tes captures."
+  - type: input
+    id: page
+    attributes:
+      label: Où étais-tu ?
+      placeholder: "Sur la fiche de Firewatch, sur mon téléphone"
+    validations:
+      required: true
+  - type: textarea
+    id: constat
+    attributes:
+      label: Que voulais-tu faire et comment ça s’est passé ?
+      placeholder: "Je cherchais le résultat du vote. J’ai essayé…"
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Une idée ou une capture à ajouter ?
+      description: Facultatif. Tu peux laisser cette partie vide.

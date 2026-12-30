@@ -1,0 +1,36 @@
+name: Présenter ma création
+description: Partager une idée visuelle, une capture ou une maquette cliquable.
+title: "[Design] "
+body:
+  - type: markdown
+    attributes:
+      value: "Tout est public ici. Pense à masquer les informations personnelles et à mentionner les sources de tes visuels."
+  - type: dropdown
+    id: format
+    attributes:
+      label: Quel est le format de ta proposition ?
+      options:
+        - Croquis ou idée de navigation
+        - Image
+        - Vidéo
+        - Maquette cliquable
+    validations:
+      required: true
+  - type: textarea
+    id: intention
+    attributes:
+      label: Quel écran as-tu changé et pourquoi ?
+      placeholder: "Je voulais faciliter le vote sur téléphone…"
+    validations:
+      required: true
+  - type: textarea
+    id: resultat
+    attributes:
+      label: Montre ton idée
+      description: Ajoute une image, une description, une vidéo ou un lien. Pour une maquette précise le chemin à suivre.
+    validations:
+      required: true
+  - type: textarea
+    id: retours
+    attributes:
+      label: Sur quoi aimerais-tu un avis ?
