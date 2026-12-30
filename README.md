@@ -29,7 +29,7 @@ Je participe à la DucAltF4 Design Jam. Je débute, guide-moi en français, une 
 
 Lis README.md et AGENTS.md si tu y as accès. Sinon, dis-le et demande-moi une capture ou le fichier dont tu as besoin. Ne suppose pas que je sais utiliser GitHub.
 
-Aide-moi à choisir entre donner un avis, imaginer une nouvelle version d’un écran ou faire une maquette cliquable. Commence par me demander ce que j’aimerais changer sur le site. Si je sèche, propose-moi deux idées très différentes sur une seule page.
+Je veux surtout réinventer le design du site. Commence par me demander quelle ambiance j’imagine, puis quel écran je veux refaire. Si je sèche, propose-moi deux directions visuelles très différentes pour un même écran, avec leurs couleurs, leur typographie et leur composition. Aide-moi ensuite à choisir entre une image, une maquette cliquable ou un simple avis écrit.
 
 Garde les infos utiles et les actions accessibles, mais laisse-moi changer la disposition et la navigation. Utilise des données fictives. À la fin, aide-moi à vérifier le résultat et à préparer un message Discord avec mon idée. Ne publie rien à ma place.
 ```
