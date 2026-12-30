@@ -6,7 +6,7 @@
 2. Ouvre le dossier extrait. Double-clique sur **index.html**. La maquette doit s’ouvrir dans ton navigateur, sur l’accueil de Duca.
 3. Duplique le fichier et nomme ta copie **ma-version.html**. Garde l’original pour comparer.
 4. Si ton IA accepte les fichiers HTML, joins la copie et explique ce que tu aimerais modifier. Tu peux utiliser le [prompt pour une version cliquable](PROMPTS.md#je-veux-faire-une-version-cliquable). Si elle ne peut pas ouvrir le fichier, commence avec une capture ou utilise un assistant qui travaille dans le dossier décompressé.
-5. Ouvre la version modifiée, puis clique sur le parcours que tu as changé. Si tu as modifié le fichier ouvert, actualise la page. Pour montrer le résultat sur Discord, tu peux enregistrer une courte vidéo ou prendre deux captures.
+5. Ouvre la version modifiée, puis clique sur le parcours que tu as changé. Si tu as modifié le fichier ouvert, actualise la page. Pour montrer le résultat sur Discord, poste une courte vidéo et joins ton fichier `.html`. Les étapes sont dans [Faire essayer ta maquette cliquable](CONTRIBUTING.md#faire-essayer-ta-maquette-cliquable).
 
 Si tu utilises un téléphone, le plus simple est d’ouvrir [la maquette en ligne](https://ducaltf4-nocturne.auquelproductions.chatgpt.site/) et de travailler sur une capture. Les liens de GitHub montrent le code source. Le ZIP te donne les fichiers à ouvrir chez toi.
 

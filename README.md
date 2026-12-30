@@ -14,7 +14,7 @@ Tu peux envoyer une phrase, dessiner un seul écran ou repenser toute la navigat
 |---|---|---|
 | Donner ton avis | Essaie de retrouver tes jeux proposés depuis l’accueil. Où as-tu hésité ? | Une phrase ou une capture annotée |
 | Changer le style | Choisis [un écran](captures/README.md) et imagine une autre version, à la main ou avec ton IA | Une image et ce que tu as voulu améliorer |
-| Faire une version jouable | Ouvre le [guide de la maquette](MAQUETTE.md) | Une courte vidéo ou une capture et un lien vers ta version si tu en as un |
+| Faire une version jouable | Ouvre le [guide de la maquette](MAQUETTE.md) | Une courte vidéo et [ton fichier `.html`](CONTRIBUTING.md#faire-essayer-ta-maquette-cliquable) |
 
 **Pour te lancer, essaie ce parcours.** Ouvre le vote, choisis un jeu et confirme. Clique sur ton avatar pour retrouver ton choix. Depuis ton compte, clique sur « Passer en régie » pour voir ce que Duca voit en live. Le petit bouton **Démo** permet de revenir en mode viewer ou de remettre le site à zéro.
 

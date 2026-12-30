@@ -12,7 +12,18 @@
 
 > J’ai imaginé [nom de ta version] pour [écran]. J’ai changé [élément] pour que [bénéfice]. Sur l’image ou dans la vidéo, regardez surtout [détail]. Vous auriez cliqué où ?
 
-Une capture ou une courte vidéo suffit. Pour une maquette, indique si elle est cliquable et comment accéder à ton écran. Si ton IA t’a aidé, tu peux raconter ce que tu lui as demandé. Tu n’as pas besoin de partager ta conversation.
+Une capture ou une courte vidéo suffit. Si ta maquette est cliquable, suis les étapes ci-dessous. Si ton IA t’a aidé, tu peux raconter ce que tu lui as demandé. Tu n’as pas besoin de partager ta conversation.
+
+### Faire essayer ta maquette cliquable
+
+1. Renomme ton fichier avec ton pseudo et ton ambiance, par exemple `pseudo-vote-neon.html`. Un seul fichier `.html` suffit s’il contient tout. Fais un ZIP seulement si ta version a besoin d’autres fichiers.
+2. Copie ce fichier dans un autre dossier et ouvre la copie, pour vérifier que les images et les animations fonctionnent.
+3. Filme ton écran pendant quelques secondes. La vidéo montre ton design à tout le monde, même sur téléphone.
+4. Poste la vidéo et le fichier dans le même message, avec la page à ouvrir et le premier clic à faire.
+
+> J’ai refait [page] en version [ambiance]. La vidéo montre le résultat. Pour essayer, téléchargez le fichier sur ordinateur, ouvrez-le dans votre navigateur, allez sur [page] et cliquez sur [élément].
+
+Tu essaies la maquette de quelqu’un ? Elle s’ouvre dans le navigateur, sans rien installer. N’y saisis jamais de mot de passe ni d’information personnelle. En cas de doute, regarde seulement la vidéo.
 
 ## Avec un compte GitHub
 

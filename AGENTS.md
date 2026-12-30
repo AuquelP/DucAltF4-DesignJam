@@ -27,6 +27,8 @@ Lis [MAQUETTE.md](MAQUETTE.md) et les sections pertinentes de [PARCOURS.md](PARC
 
 Le prototype de référence est un fichier HTML autonome contenant les styles, les illustrations SVG, les données fictives et le JavaScript. Le bloc `mon-design` est prévu pour les premiers essais CSS. Conserve une version ouvrable en local. Si un autre format est explicitement demandé, donne une procédure de prévisualisation accessible à la personne.
 
+**Si tu ne peux pas modifier ou rendre le fichier complet**, par exemple dans un chat web, crée une seule page autonome en `.html` à partir d’une capture, avec son action principale simulée. Dis clairement que les autres pages ne sont pas incluses. Ne rends jamais un fichier incomplet comme s’il était terminé.
+
 Vérifie le parcours touché, le retour arrière, un état vide ou modifié et le rendu sur ordinateur et téléphone. Vérifie aussi qu’on peut encore changer de rôle et réinitialiser la démo. Si tu ne peux pas l’exécuter, dis ce qui reste à tester et donne deux ou trois gestes précis. Ne prétends jamais avoir validé un écran que tu n’as pas vu.
 
 ## Limites de l’événement
@@ -38,4 +40,4 @@ Vérifie le parcours touché, le retour arrière, un état vide ou modifié et l
 
 ## Terminer avec la personne
 
-Donne le résultat dans un format qu’elle peut ouvrir. Pour un fichier, explique où il se trouve et comment le voir. Termine par une proposition de message Discord en français, avec l’écran, l’idée et ce qu’on peut tester. Laisse la personne choisir si elle le partage. Pour un dépôt, suis [CONTRIBUTING.md](CONTRIBUTING.md).
+Donne le résultat dans un format qu’elle peut ouvrir. Pour un fichier, explique où il se trouve et comment le voir. Pour une maquette cliquable, livre de préférence un seul fichier `.html` autonome et conseille de poster une courte vidéo avec ce fichier, en suivant [CONTRIBUTING.md](CONTRIBUTING.md#faire-essayer-ta-maquette-cliquable). Termine par une proposition de message Discord en français, avec l’écran, l’idée et ce qu’on peut tester. Laisse la personne choisir si elle le partage. Pour un dépôt, suis [CONTRIBUTING.md](CONTRIBUTING.md).
